@@ -1,0 +1,41 @@
+# Maxfiy qiymatlar
+.env
+.env.local
+.env.*.local
+
+# Server kalitlari va operator eslatmalari (faqat shu kompyuterda)
+*.pem
+SERVER_VA_LOYIHA_TAHLILI.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.db-*
+*.db.bak
+*.db.bak-*
+*.sqlite3
+*.sqlite3-*
+
+# Node
+node_modules/
+**/dist/
+**/dist-ssr/
+*.tsbuildinfo
+.vite/
+*.log
+
+# Katta yoki generatsiya qilinadigan fayllar
+*.onnx
+*.wav
+*.mp3
+# Qurilma va sayt ovozli yo'riqnomalari repoda saqlanadi
+!qurilma/public/audio/**/*.mp3
+!sayt-va-bot/web/public/audio/**/*.mp3
+*.webm
+*.mp4
+/face_landmarker.task
+/.deploy/
