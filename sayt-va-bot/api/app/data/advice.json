@@ -1,0 +1,421 @@
+{
+  "meta": {
+    "version": "1.1.0",
+    "doctor_review_required": true,
+    "note": "Tibbiy chegaralar va matnlar oftalmolog/optometrist tomonidan tasdiqlanishi shart."
+  },
+  "disclaimers": {
+    "uz-latn": "Bu tibbiy tashxis emas, dastlabki skrining. Aniq tashxis va davolash uchun optometrist yoki oftalmolog ko'rigidan o'ting.",
+    "uz-cyrl": "Бу тиббий ташхис эмас, дастлабки скрининг. Аниқ ташхис ва даволаш учун оптометрист ёки офтальмолог кўригидан ўтинг.",
+    "ru": "Это не медицинский диагноз, а предварительный скрининг. Для точного диагноза и лечения обратитесь к оптометристу или офтальмологу."
+  },
+  "emergency": {
+    "id": "emergency_red_flag",
+    "severity": "emergency",
+    "uz-latn": {
+      "what_detected": "Shoshilinch e'tibor talab qiluvchi alomatlar belgilandi.",
+      "what_it_could_mean": "Bu belgilar shoshilinch tibbiy yordam talab qiladigan ko'z yoki asab tizimi holati belgisi bo'lishi mumkin.",
+      "actions": [
+        "Testni davom ettirmang va kutmang.",
+        "Darhol tez yordam (103) chaqiring yoki eng yaqin ko'z shifoxonasi shoshilinch bo'limiga boring.",
+        "Ko'zingizni ishqalamang va o'zboshimchalik bilan tomchi ishlatmang."
+      ],
+      "timeframe": "Darhol (hozir)",
+      "specialist": "Tez yordam (103) / Shoshilinch oftalmolog"
+    },
+    "uz-cyrl": {
+      "what_detected": "Шошилинч эътибор талаб қилувчи аломатлар белгиланди.",
+      "what_it_could_mean": "Бу белгилар шошилинч тиббий ёрдам талаб қиладиган кўз ёки асаб тизими ҳолати белгиси бўлиши мумкин.",
+      "actions": [
+        "Тестни давом эттирманг ва кутманг.",
+        "Дарҳол тез ёрдам (103) чақиринг ёки энг яқин кўз шифохонаси шошилинч бўлимига боринг.",
+        "Кўзингизни ишқаламанг ва ўзбошимчалик билан томчи ишлатманг."
+      ],
+      "timeframe": "Дарҳол (ҳозир)",
+      "specialist": "Тез ёрдам (103) / Шошилинч офтальмолог"
+    },
+    "ru": {
+      "what_detected": "Отмечены симптомы, требующие срочного внимания.",
+      "what_it_could_mean": "Эти признаки могут указывать на состояние, требующее неотложной медицинской помощи.",
+      "actions": [
+        "Не продолжайте тест и не ждите.",
+        "Немедленно вызовите скорую помощь (103) или обратитесь в ближайшее отделение экстренной офтальмологии.",
+        "Не трите глаз и не используйте капли самостоятельно."
+      ],
+      "timeframe": "Немедленно",
+      "specialist": "Скорая помощь (103) / Дежурный офтальмолог"
+    }
+  },
+  "rules": [
+    {
+      "id": "va_under_6_notice",
+      "severity": "yellow",
+      "uz-latn": {
+        "what_detected": "Foydalanuvchi yoshi 6 yoshdan kichik deb ko'rsatildi.",
+        "what_it_could_mean": "Ushbu ekran testi 6 yoshgacha bo'lgan bolalar uchun yetarlicha aniq bo'lmasligi mumkin.",
+        "actions": [
+          "Kichik yoshdagi bolalar ko'rish qobiliyatini maxsus bolalar usulida tekshirish kerak.",
+          "Profilaktik ko'rik uchun bolalar oftalmologiga yoziling.",
+          "Bolaning televizor yoki kitobga juda yaqin o'tirishini kuzating."
+        ],
+        "timeframe": "Rejali (1 oy ichida)",
+        "specialist": "Bolalar oftalmologi"
+      },
+      "uz-cyrl": {
+        "what_detected": "Фойдаланувчи ёши 6 ёшдан кичик деб кўрсатилди.",
+        "what_it_could_mean": "Ушбу экран тести 6 ёшгача бўлган болалар учун етарлича аниқ бўлмаслиги мумкин.",
+        "actions": [
+          "Кичик ёшдаги болалар кўриш қобилиятини махсус болалар усулида текшириш керак.",
+          "Профилактик кўрик учун болалар офтальмологига ёзилинг.",
+          "Боланинг телевизор ёки китобга жуда яқин ўтиришини кузатинг."
+        ],
+        "timeframe": "Режали (1 ой ичида)",
+        "specialist": "Болалар офтальмологи"
+      },
+      "ru": {
+        "what_detected": "Указан возраст младше 6 лет.",
+        "what_it_could_mean": "Экранный скрининг может быть недостаточно точным для детей младше 6 лет.",
+        "actions": [
+          "Зрение детей раннего возраста оценивается специальными детскими методиками.",
+          "Запишитесь на профилактический осмотр к детскому офтальмологу.",
+          "Обращайте внимание, не подходит ли ребёнок слишком близко к экрану или книге."
+        ],
+        "timeframe": "Планово (в течение 1 месяца)",
+        "specialist": "Детский офтальмолог"
+      }
+    },
+    {
+      "id": "va_red",
+      "severity": "red",
+      "uz-latn": {
+        "what_detected": "Bir yoki ikkala ko'zda ko'rish o'tkirligi pasaygan ko'rinadi (o'nlik < 0.5 / logMAR > 0.3).",
+        "what_it_could_mean": "Uzoqni yoki umumiy tasvirni aniq ko'rishda sezilarli pasayish bo'lishi mumkin (masalan, ko'zoynak kerakligi yoki boshqa sabab).",
+        "actions": [
+          "Yaqin kunlarda oftalmolog yoki optometrist ko'rigidan o'ting.",
+          "Ushbu skrining natijasini (yoki PDF hisobotni) shifokorga ko'rsating.",
+          "Tekshiruvgacha ko'zoynaksiz xavfli ishlarni (ayniqsa tunda haydashni) ehtiyotkorlik bilan bajaring."
+        ],
+        "timeframe": "1-2 hafta ichida",
+        "specialist": "Oftalmolog yoki optometrist"
+      },
+      "uz-cyrl": {
+        "what_detected": "Бир ёки иккала кўзда кўриш ўткирлиги пасайган кўринади (ўнлик < 0.5 / logMAR > 0.3).",
+        "what_it_could_mean": "Узоқни ёки умумий тасвирни аниқ кўришда сезиларли пасайиш бўлиши мумкин (масалан, кўзойнак кераклиги ёки бошқа сабаб).",
+        "actions": [
+          "Яқин кунларда офтальмолог ёки оптометрист кўригидан ўтинг.",
+          "Ушбу скрининг натижасини (ёки PDF ҳисоботни) шифокорга кўрсатинг.",
+          "Текширувгача кўзойнаксиз хавфли ишларни (айниqса тунда ҳайдашни) эҳтиёткорлик билан бажаринг."
+        ],
+        "timeframe": "1-2 ҳафта ичида",
+        "specialist": "Офтальмолог ёки оптометрист"
+      },
+      "ru": {
+        "what_detected": "Отмечено снижение остроты зрения на одном или обоих глазах (десятичная < 0.5 / logMAR > 0.3).",
+        "what_it_could_mean": "Возможно заметное снижение чёткости зрения (например, потребность в коррекции или иная причина, требующая проверки).",
+        "actions": [
+          "Запишитесь на очный осмотр к офтальмологу или оптометристу в ближайшее время.",
+          "Покажите врачу результаты этого скрининга (или PDF-отчёт).",
+          "До осмотра будьте осторожны при вождении, особенно в тёмное время суток."
+        ],
+        "timeframe": "В течение 1–2 недель",
+        "specialist": "Офтальмолог или оптометрист"
+      }
+    },
+    {
+      "id": "va_asymmetry",
+      "severity": "red",
+      "uz-latn": {
+        "what_detected": "O'ng va chap ko'z natijalari orasida sezilarli farq (≥ 0.2 logMAR) aniqlandi.",
+        "what_it_could_mean": "Ko'zlardan biri ikkinchisiga qaraganda sustroq ko'rayotgan bo'lishi mumkin; bolalarda bu ayniqsa muhim (ambliopiya xavfini istisno qilish kerak).",
+        "actions": [
+          "Har ikki ko'zni alohida tekshirtirish uchun oftalmologga murojaat qiling.",
+          "Agar test bolada o'tkazilgan bo'lsa, ko'rikni kechiktirmang.",
+          "Ikkinchi marta testni yaxshi yoritilgan xonada ko'zni bosmasdan qayta tekshirib ko'ring."
+        ],
+        "timeframe": "1-2 hafta ichida",
+        "specialist": "Oftalmolog"
+      },
+      "uz-cyrl": {
+        "what_detected": "Ўнг ва чап кўз натижалари орасида сезиларли фарқ (≥ 0.2 logMAR) аниқланди.",
+        "what_it_could_mean": "Кўзлардан бири иккинчисига қараганда сустроқ кўраётган бўлиши мумкин; болаларда бу айниқса муҳим (амблиопия хавфини истисно қилиш керак).",
+        "actions": [
+          "Ҳар икки кўзни алоҳида текширтириш учун офтальмологга мурожаат қилинг.",
+          "Агар тест болада ўтказилган бўлса, кўрикни кечиктирманг.",
+          "Иккинчи марта тестни яхши ёритилган хонада кўзни босмасдан қайта текшириб кўринг."
+        ],
+        "timeframe": "1-2 ҳафта ичида",
+        "specialist": "Офтальмолог"
+      },
+      "ru": {
+        "what_detected": "Выявлена заметная разница между правым и левым глазом (≥ 0.2 logMAR).",
+        "what_it_could_mean": "Один глаз может видеть слабее другого; у детей это особенно важно проверить для исключения амблиопии.",
+        "actions": [
+          "Обратитесь к офтальмологу для раздельной проверки обоих глаз.",
+          "Если тест проходил ребёнок, не откладывайте визит.",
+          "При сомнении повторите тест при хорошем освещении, не надавливая на закрытый глаз."
+        ],
+        "timeframe": "В течение 1–2 недель",
+        "specialist": "Офтальмолог"
+      }
+    },
+    {
+      "id": "va_yellow",
+      "severity": "yellow",
+      "uz-latn": {
+        "what_detected": "Ko'rish o'tkirligi biroz pasaygan bo'lishi mumkin (o'nlik 0.5 – 0.79 / logMAR 0.11 – 0.3).",
+        "what_it_could_mean": "Yengil refraksiya o'zgarishi (ko'zoynak kerak bo'lishi) yoki test paytidagi charchoq/yorug'lik ta'siri bo'lishi mumkin.",
+        "actions": [
+          "Optometrist yoki oftalmologda profilaktik tekshiruvdan o'ting.",
+          "O'qish va ishlash paytida xona yorug'ligini yaxshilang, doska yoki ekranga qulay masofada o'tiring.",
+          "1-2 oydan keyin skriningni qayta o'tkazing."
+        ],
+        "timeframe": "1 oy ichida",
+        "specialist": "Optometrist / Oftalmolog"
+      },
+      "uz-cyrl": {
+        "what_detected": "Кўриш ўткирлиги бироз пасайган бўлиши мумкин (ўнлик 0.5 – 0.79 / logMAR 0.11 – 0.3).",
+        "what_it_could_mean": "Енгил рефракция ўзгариши (кўзойнак керак бўлиши) ёки тест пайтидаги чарчоқ/ёруғлик таъсири бўлиши мумкин.",
+        "actions": [
+          "Оптометрист ёки офтальмологта профилактик текширувдан ўтинг.",
+          "Ўқиш ва ишлаш пайтида хона ёруғлигини яхшиланг, доска ёки экранга қулай масофада ўтиринг.",
+          "1-2 ойдан кейин скринингни қайта ўтказинг."
+        ],
+        "timeframe": "1 ой ичида",
+        "specialist": "Оптометрист / Офтальмолог"
+      },
+      "ru": {
+        "what_detected": "Острота зрения может быть немного снижена (десятичная 0.5 – 0.79 / logMAR 0.11 – 0.3).",
+        "what_it_could_mean": "Возможна лёгкая аномалия рефракции либо влияние усталости и освещения во время теста.",
+        "actions": [
+          "Пройдите плановую проверку у оптометриста или офтальмолога.",
+          "Обеспечьте хорошее освещение при чтении и работе за экраном.",
+          "Повторите скрининг через 1–2 месяца."
+        ],
+        "timeframe": "В течение 1 месяца",
+        "specialist": "Оптометрист / Офтальмолог"
+      }
+    },
+    {
+      "id": "va_green",
+      "severity": "green",
+      "uz-latn": {
+        "what_detected": "Skrining bo'yicha har ikki ko'zda ko'rish o'tkirligi yaxshi ko'rsatkichda (o'nlik ≥ 0.8 / logMAR ≤ 0.1).",
+        "what_it_could_mean": "Hozircha uzoqni ko'rishda sezilarli muammo ko'rinmadi, ammo ekran skriningi to'liq shifokor ko'rigining o'rnini bosmaydi.",
+        "actions": [
+          "20-20-20 qoidasiga amal qiling: har 20 daqiqada 20 soniya davomida 6 metr uzoqlikka qarang.",
+          "Ochiq havoda ko'proq vaqt o'tkazing va quyoshda UV-himoyali ko'zoynak taqing.",
+          "Yiliga bir marta profilaktik ko'z ko'rigidan o'ting."
+        ],
+        "timeframe": "Yiliga 1 marta",
+        "specialist": "Profilaktik ko'rik (optometrist/oftalmolog)"
+      },
+      "uz-cyrl": {
+        "what_detected": "Скрининг бўйича ҳар икки кўзда кўриш ўткирлиги яхши кўрсаткичда (ўнлик ≥ 0.8 / logMAR ≤ 0.1).",
+        "what_it_could_mean": "Ҳозирча узоқни кўришда сезиларли муаммо кўринмади, аммо экран скрининги тўлиқ шифокор кўригининг ўрнини босмайди.",
+        "actions": [
+          "20-20-20 қоидасига амал қилинг: ҳар 20 дақиқада 20 сония давомида 6 метр узоқликка қаранг.",
+          "Очиқ ҳавода кўпроқ вақт ўтказинг ва қуёшда UV-ҳимояли кўзойнак тақинг.",
+          "Йилига бир марта профилактик кўз кўригидан ўтинг."
+        ],
+        "timeframe": "Йилига 1 марта",
+        "specialist": "Профилактик кўрик (оптометрист/офтальмолог)"
+      },
+      "ru": {
+        "what_detected": "По результатам скрининга острота зрения на обоих глазах в пределах нормы (≥ 0.8 / logMAR ≤ 0.1).",
+        "what_it_could_mean": "Существенных отклонений при экранном скрининге не выявлено, но тест не заменяет очный осмотр.",
+        "actions": [
+          "Соблюдайте правило 20-20-20: каждые 20 минут смотрите на 6 метров вдаль 20 секунд.",
+          "Проводите больше времени на свежем воздухе, на солнце используйте очки с UV-защитой.",
+          "Проходите профилактический осмотр раз в год."
+        ],
+        "timeframe": "1 раз в год",
+        "specialist": "Профилактический осмотр"
+      }
+    },
+    {
+      "id": "color_notice",
+      "severity": "yellow",
+      "uz-latn": {
+        "what_detected": "Rangli plastinalarda bir nechta raqamni ajratishda qiyinchilik qayd etildi.",
+        "what_it_could_mean": "Rang ajratishda o'ziga xoslik (masalan, tug'ma rang ko'rish xususiyati) yoki ekran rang sozlamalari ta'siri bo'lishi mumkin. Bu plastinalar klinik tasdiqlanmagan.",
+        "actions": [
+          "Rasmiy rang ko'rish tekshiruvi (Ishihara/Rabkin jadvallari) uchun oftalmologga murojaat qiling.",
+          "Tekshiruvni ekran 'Night Shift / Ko'k nur filtri' o'chirilgan holatda qayta sinab ko'ring.",
+          "Kasb tanlashda (haydovchilik, elektr, dizayn) rasmiy ko'rik natijasini inobatga oling."
+        ],
+        "timeframe": "Rejali (1-2 oy ichida)",
+        "specialist": "Oftalmolog"
+      },
+      "uz-cyrl": {
+        "what_detected": "Рангли пластиналарда бир нечта рақамни ажратишда қийинчилик қайд этилди.",
+        "what_it_could_mean": "Ранг ажратишда ўзига хослик ёки экран ранг созламалари таъсири бўлиши мумкин. Ушбу пластиналар клиник тасдиқланмаган.",
+        "actions": [
+          "Расмий ранг кўриш текшируви учун офтальмологга мурожаат қилинг.",
+          "Текширувни экраннинг кўк нур фильтри ўчирилган ҳолатда қайта синаб кўринг.",
+          "Касб танлашда расмий кўрик натижасини инобатга олинг."
+        ],
+        "timeframe": "Режали (1-2 ой ичида)",
+        "specialist": "Офтальмолог"
+      },
+      "ru": {
+        "what_detected": "Отмечены затруднения при различении цифр на цветных пластинах.",
+        "what_it_could_mean": "Возможна особенность цветовосприятия либо влияние настроек экрана. Экранные пластины не являются клиническим тестом.",
+        "actions": [
+          "Пройдите официальную проверку цветоощущения у офтальмолога.",
+          "Убедитесь, что фильтр синего света (Night Shift) выключен.",
+          "Учитывайте официальную проверку при выборе профессий с требованиями к цветовосприятию."
+        ],
+        "timeframe": "Планово (в течение 1–2 месяцев)",
+        "specialist": "Офтальмолог"
+      }
+    },
+    {
+      "id": "astig_notice",
+      "severity": "yellow",
+      "uz-latn": {
+        "what_detected": "Radial chiziqlarning ayrimlari boshqalaridan qoraroq/ravshanroq ko'ringani belgilandi.",
+        "what_it_could_mean": "Bu astigmatizm (shox parda egriligi tufayli tasvirning biroz cho'zilishi/xiralashishi) belgisi bo'lishi mumkin.",
+        "actions": [
+          "Refraksiyani aniq o'lchash uchun optometrist yoki oftalmolog ko'rigidan o'ting.",
+          "Ko'zoynak yoki linzani faqat shifokor retsepti bilan tanlang.",
+          "Ekranga uzoq tikilganda ko'zga dam bering."
+        ],
+        "timeframe": "1 oy ichida",
+        "specialist": "Optometrist / Oftalmolog"
+      },
+      "uz-cyrl": {
+        "what_detected": "Радиал чизиқларнинг айримлари бошқаларидан қорароқ/равшанроқ кўрингани белгиланди.",
+        "what_it_could_mean": "Бу астигматизм белгиси бўлиши мумкин.",
+        "actions": [
+          "Рефракцияни аниқ ўлчаш учун оптометрист ёки офтальмолог кўригидан ўтинг.",
+          "Кўзойнак ёки линзани фақат шифокор рецепти билан танланг.",
+          "Экранга узоқ тикилганда кўзга дам беринг."
+        ],
+        "timeframe": "1 ой ичида",
+        "specialist": "Оптометрист / Офтальмолог"
+      },
+      "ru": {
+        "what_detected": "Отмечено, что отдельные радиальные линии кажутся темнее или чётче других.",
+        "what_it_could_mean": "Это может быть признаком астигматизма.",
+        "actions": [
+          "Пройдите проверку рефракции у оптометриста или офтальмолога.",
+          "Подбирайте очки или контактные линзы только по рецепту специалиста.",
+          "Делайте перерывы при длительной зрительной нагрузке."
+        ],
+        "timeframe": "В течение 1 месяца",
+        "specialist": "Оптометрист / Офтальмолог"
+      }
+    },
+    {
+      "id": "amsler_red",
+      "severity": "red",
+      "uz-latn": {
+        "what_detected": "Amsler to'rida egilgan, to'lqinsimon chiziqlar yoki xira/qora hudud belgilandi.",
+        "what_it_could_mean": "Markaziy ko'rish (to'r pardaning makula sohasi) bilan bog'liq o'zgarish belgisi bo'lishi mumkin. Buni shifokor ko'rishi muhim.",
+        "actions": [
+          "Yaqin kunlarda oftalmolog (ko'z tubi tekshiruvi) ko'rigiga yoziling.",
+          "Agar chiziqlar egilishi to'satdan kuchaysa, shoshilinch murojaat qiling.",
+          "Tekshiruvgacha ko'rish o'zgarishini kuzatib boring."
+        ],
+        "timeframe": "Yaqin kunlarda (3-7 kun)",
+        "specialist": "Oftalmolog"
+      },
+      "uz-cyrl": {
+        "what_detected": "Амслер тўрида эгилган, тўлқинсимон чизиқлар ёки хира/қора ҳудуд белгиланди.",
+        "what_it_could_mean": "Марказий кўриш билан боғлиқ ўзгариш белгиси бўлиши мумкин. Буни шифокор кўриши муҳим.",
+        "actions": [
+          "Яқин кунларда офтальмолог кўригига ёзилинг.",
+          "Агар чизиқлар эгилиши тўсатдан кучайса, шошилинч мурожаат қилинг.",
+          "Текширувгача кўриш ўзгаришини кузатиб боринг."
+        ],
+        "timeframe": "Яқин кунларда (3-7 кун)",
+        "specialist": "Офтальмолог"
+      },
+      "ru": {
+        "what_detected": "На сетке Амслера отмечены искривлённые линии или тёмные/размытые участки.",
+        "what_it_could_mean": "Это может указывать на изменения в центральной зоне сетчатки (макуле), требующие очного осмотра.",
+        "actions": [
+          "Запишитесь к офтальмологу для осмотра глазного дна в ближайшие дни.",
+          "Если искажения усиливаются внезапно, обратитесь за срочной помощью.",
+          "Покажите результаты теста врачу."
+        ],
+        "timeframe": "В ближайшие 3–7 дней",
+        "specialist": "Офтальмолог"
+      }
+    },
+    {
+      "id": "near_yellow",
+      "severity": "yellow",
+      "uz-latn": {
+        "what_detected": "40 sm masofadagi mayda matnni o'qishda qiyinchilik belgilandi.",
+        "what_it_could_mean": "Yaqinni ko'rish (masalan, yoshga bog'liq presbiopiya yoki ko'zoynak sozlash zarurati) o'zgargan bo'lishi mumkin.",
+        "actions": [
+          "Optometristda o'qish uchun ko'rish tekshiruvidan o'ting.",
+          "O'qishda qo'shimcha yorug'lik manbasidan foydalaning.",
+          "Tayyor do'kon ko'zoynaklarini tekshiruvsiz tanlamang."
+        ],
+        "timeframe": "1 oy ichida",
+        "specialist": "Optometrist"
+      },
+      "uz-cyrl": {
+        "what_detected": "40 см масофадаги майда матнни ўқишда қийинчилик белгиланди.",
+        "what_it_could_mean": "Яқинни кўриш ўзгарган бўлиши мумкин.",
+        "actions": [
+          "Оптометристда ўқиш учун кўриш текширувидан ўтинг.",
+          "Ўқишда қўшимча ёруғлик манбаидан фойдаланинг.",
+          "Тайёр дўкон кўзойнакларини текширувсиз танламанг."
+        ],
+        "timeframe": "1 ой ичида",
+        "specialist": "Оптометрист"
+      },
+      "ru": {
+        "what_detected": "Отмечены трудности при чтении мелкого текста на расстоянии 40 см.",
+        "what_it_could_mean": "Возможны возрастные изменения фокусировки вблизи (пресбиопия) или необходимость коррекции.",
+        "actions": [
+          "Пройдите проверку зрения для чтения у оптометриста.",
+          "Используйте хорошее локальное освещение при чтении.",
+          "Не подбирайте готовые очки без проверки."
+        ],
+        "timeframe": "В течение 1 месяца",
+        "specialist": "Оптометрист"
+      }
+    },
+    {
+      "id": "screen_fatigue_habit",
+      "severity": "yellow",
+      "uz-latn": {
+        "what_detected": "Kuniga ≥ 6 soat ekran va ko'z charchashi/qurishi belgilandi.",
+        "what_it_could_mean": "Raqamli ko'z charchashi (ekranga uzoq tikilganda kam kiprik qoqish) bo'lishi mumkin.",
+        "actions": [
+          "20-20-20 qoidasi: har 20 daqiqada 20 soniya ~6 m uzoqqa qarang.",
+          "Ekran ko'zdan 50–70 sm uzoqlikda va yorug'ligi xonaga mos bo'lsin.",
+          "Shikoyatlar davom etsa, shifokor bilan maslahatlashing (o'zboshimchalik bilan tomchi ishlatmang)."
+        ],
+        "timeframe": "Har kuni (odat)",
+        "specialist": "Oftalmolog (zarurat bo'lsa)"
+      },
+      "uz-cyrl": {
+        "what_detected": "Кунига ≥ 6 соат экран ва кўз чарчаши/қуриши белгиланди.",
+        "what_it_could_mean": "Рақамли кўз чарчаши бўлиши мумкин.",
+        "actions": [
+          "20-20-20 қоидаси: ҳар 20 дақиқада 20 сония ~6 м узоққа қаранг.",
+          "Экран кўздан 50–70 см узоқликда ва ёруғлиги хонага мос бўлсин.",
+          "Шикоятлар давом этса, шифокор билан маслаҳатлашинг."
+        ],
+        "timeframe": "Ҳар куни (одат)",
+        "specialist": "Офтальмолог (зарурат бўлса)"
+      },
+      "ru": {
+        "what_detected": "Отмечена нагрузка за экраном ≥ 6 ч/день и усталость или сухость глаз.",
+        "what_it_could_mean": "Возможен синдром зрительной усталости при длительной работе за экраном.",
+        "actions": [
+          "Правило 20-20-20: каждые 20 минут смотрите вдаль на 6 метров 20 секунд.",
+          "Держите экран на расстоянии 50–70 см при ровном освещении комнаты.",
+          "Если дискомфорт сохраняется, проконсультируйтесь с врачом."
+        ],
+        "timeframe": "Ежедневно",
+        "specialist": "Офтальмолог (при сохранении жалоб)"
+      }
+    }
+  ]
+}
