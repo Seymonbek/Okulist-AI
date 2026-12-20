@@ -1,0 +1,11 @@
+[Unit]
+Description=Okulist AI: har kecha 02:30 (Toshkent) zaxira
+
+[Timer]
+# 21:30 UTC = 02:30 Toshkent; server o'chiq bo'lgan bo'lsa, yoqilganda darhol bajariladi
+OnCalendar=*-*-* 21:30:00 UTC
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,60 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: kozim
+      POSTGRES_USER: kozim
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docs/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kozim -d kozim"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ./api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+asyncpg://kozim:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@postgres:5432/kozim
+      ENVIRONMENT: production
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:?Set TELEGRAM_BOT_TOKEN in .env}
+      WEBAPP_URL: ${WEBAPP_URL:?Set WEBAPP_URL in .env}
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET in .env}
+      STAFF_LOGIN_PASSWORD: ${STAFF_LOGIN_PASSWORD:?Set STAFF_LOGIN_PASSWORD in .env}
+      KIOSK_DEFAULT_DEVICE_KEY: ${KIOSK_DEFAULT_DEVICE_KEY:?Set KIOSK_DEFAULT_DEVICE_KEY in .env}
+      KIOSK_DEFAULT_ADMIN_PIN: ${KIOSK_DEFAULT_ADMIN_PIN:?Set KIOSK_DEFAULT_ADMIN_PIN in .env}
+      ALLOW_DEV_AUTH: ${ALLOW_DEV_AUTH:-false}
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:5174,http://127.0.0.1:5174}
+      WHISPER_MODEL_SIZE: ${WHISPER_MODEL_SIZE:-base}
+    ports:
+      - "8001:8001"
+
+  bot:
+    build:
+      context: .
+      dockerfile: bot/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      api:
+        condition: service_started
+    environment:
+      DATABASE_URL: postgresql+asyncpg://kozim:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@postgres:5432/kozim
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:?Set TELEGRAM_BOT_TOKEN in .env}
+      WEBAPP_URL: ${WEBAPP_URL:?Set WEBAPP_URL in .env}
+      API_INTERNAL_URL: http://api:8001
+
+volumes:
+  pgdata:
+
