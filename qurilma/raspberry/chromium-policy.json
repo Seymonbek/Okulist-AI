@@ -1,0 +1,9 @@
+{
+  "VideoCaptureAllowedUrls": ["__ORIGIN__"],
+  "AudioCaptureAllowedUrls": ["__ORIGIN__"],
+  "AutoplayAllowed": true,
+  "TranslateEnabled": false,
+  "PasswordManagerEnabled": false,
+  "BrowserSignin": 0,
+  "DefaultNotificationsSetting": 2
+}

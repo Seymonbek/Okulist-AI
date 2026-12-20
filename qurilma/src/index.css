@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #F7FAF9;
+  --surface: #FFFFFF;
+  --surface-solid: #FFFFFF;
+  --text: #14243A;
+  --muted: #4E6478;
+  --border: rgba(20, 36, 58, 0.11);
+  --primary: #008F87;
+  --primary-hover: #007770;
+  --primary-soft: #DDF4F0;
+  --good: #008F87;
+  --warn: #D97706;
+  --bad: #B42318;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  touch-action: manipulation;
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature soft clinical background with curved #DDF4F0 corner waves matching the Kiosk spec */
+.kiosk-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(160deg, #FAFCFB 0%, #F7FAF9 55%, #F2F9F7 100%);
+}
+
+.kiosk-wave-tr {
+  position: absolute;
+  top: -120px;
+  right: -110px;
+  width: 480px;
+  height: 360px;
+  border-radius: 54% 46% 38% 62% / 44% 39% 61% 56%;
+  background: radial-gradient(circle at 35% 55%, rgba(0, 143, 135, 0.22), rgba(221, 244, 240, 0.9) 70%);
+}
+
+.kiosk-wave-bl {
+  position: absolute;
+  bottom: -140px;
+  left: -120px;
+  width: 520px;
+  height: 360px;
+  border-radius: 46% 54% 62% 38% / 55% 44% 56% 45%;
+  background: radial-gradient(circle at 65% 35%, rgba(0, 143, 135, 0.17), rgba(221, 244, 240, 0.88) 72%);
+}
+
+.kiosk-card {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow:
+    0 18px 42px -24px rgba(20, 36, 58, 0.14),
+    0 4px 14px -4px rgba(0, 143, 135, 0.06);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
