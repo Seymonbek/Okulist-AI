@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://okulist.ursu.uz/sitemap.xml

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6faf9"/>
+      <stop offset="100%" stop-color="#e3f3ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="980" cy="315" r="220" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="10 10" opacity="0.28"/>
+  <circle cx="980" cy="315" r="145" fill="none" stroke="#0f766e" stroke-width="3" opacity="0.38"/>
+  <circle cx="980" cy="315" r="56" fill="#0f766e" opacity="0.18"/>
+  <text x="90" y="210" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f766e">Okulist AI</text>
+  <text x="90" y="300" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="800" fill="#102a2e">Ko'zingizni uydan chiqmasdan</text>
+  <text x="90" y="370" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="800" fill="#102a2e">dastlabki tekshiring</text>
+  <text x="90" y="445" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="500" fill="#4b676c">Harf, rang, astigmatizm va Amsler to'ri skriningi • Tashxis emas</text>
+</svg>
